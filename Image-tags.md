@@ -2,6 +2,6 @@
 | Target | Latest Build Image Tag | Deployed Image Tag in DEV | Deployed Image Tag in TEST | Deployed Image Tag in PROD |
 |:------------:|:------------:|:------------:|:------------:|:------------:|
 | GRS-DATS API | [216](https://github.com/bcgov/citz-grs-dats/pull/216)<br>📅 `Aug 08, 2024` | [216](https://github.com/bcgov/citz-grs-dats/pull/216)<br>📅 `Aug 08, 2024` | [216](https://github.com/bcgov/citz-grs-dats/pull/216)<br>📅 `Aug 08, 2024` |  |
-| GRS-DATS APP | [216](https://github.com/bcgov/citz-grs-dats/pull/216)<br>📅 `Aug 08, 2024` | [216](https://github.com/bcgov/citz-grs-dats/pull/216)<br>📅 `Aug 08, 2024` | [216](https://github.com/bcgov/citz-grs-dats/pull/216)<br>📅 `Aug 08, 2024` |  |
+| GRS-DATS APP | [217](https://github.com/bcgov/citz-grs-dats/pull/217)<br>📅 `Aug 09, 2024` | [216](https://github.com/bcgov/citz-grs-dats/pull/216)<br>📅 `Aug 08, 2024` | [216](https://github.com/bcgov/citz-grs-dats/pull/216)<br>📅 `Aug 08, 2024` |  |
 
 <!-- END_UPDATE_TABLE -->
