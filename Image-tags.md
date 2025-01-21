@@ -1,6 +1,6 @@
 <!-- START_UPDATE_TABLE -->
 | Target | Latest Build Image Tag | Deployed Image Tag in DEV | Deployed Image Tag in TEST | Deployed Image Tag in PROD |
 |:------------:|:------------:|:------------:|:------------:|:------------:|
-| GRS-DATS API | [416](https://github.com/bcgov/citz-grs-dats/pull/416)<br>📅 `Jan 08, 2025` |  |  |  |
+| GRS-DATS API | [437](https://github.com/bcgov/citz-grs-dats/pull/437)<br>📅 `Jan 21, 2025` |  |  |  |
 
 <!-- END_UPDATE_TABLE -->
